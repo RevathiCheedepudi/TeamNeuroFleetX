@@ -1,6 +1,6 @@
 # 🚗 NeuroFleetX: Urban Fleet & Traffic Intelligence
 
-NeuroFleetX is a full-stack, enterprise-grade urban mobility and smart fleet management platform. Built with **Spring Boot 3.2** and **React 19**, it leverages real-time vehicle telemetry, AI-driven route and load optimization, predictive vehicle maintenance, and role-based operational workflows.
+NeuroFleetX is a full-stack, enterprise-grade urban mobility and smart fleet management platform. Built with **Spring Boot 3.2** and **React 19**, it leverages real-time vehicle telemetry, driven route and load optimization, predictive vehicle maintenance, and role-based operational workflows.
 
 ---
 
